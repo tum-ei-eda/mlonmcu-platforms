@@ -1,0 +1,8 @@
+menu "RVV bench"
+    config RVV_BENCH_DIR
+        string "Path to mlonmcu-sw/lib/rvv_bench"
+        default ""
+    config RVV_BENCH_BENCHMARK
+        string "Benchmark name"
+        default "instructions_scalar"
+endmenu

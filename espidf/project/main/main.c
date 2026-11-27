@@ -46,7 +46,9 @@
 
 void target_init() {
     printf("MLonMCU: START\n");
+#ifdef CSR_PCER_MACHINE
     RV_WRITE_CSR(CSR_PCER_MACHINE, PCER_INIT_VAL);
+#endif
 }
 
 void target_deinit() {
